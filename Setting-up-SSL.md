@@ -1,3 +1,5 @@
+Because it is not possible to get a valid SSL certificate for the `localhost` domain, you will need to import this project's self-signed certificate to your trusted certificate store. This is safe to do and can easily be reverted after the project is over for additional peace of mind.
+
 # Windows
 1. From the project directory in Explorer, open `./proxy/virtudoc-https.pfx`.
 2. In the dialog box that appears, select `Current User`
