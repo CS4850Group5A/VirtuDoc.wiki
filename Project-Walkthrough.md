@@ -16,7 +16,7 @@ This directory contains configuration for the SSL proxy.
 This folder contains auto-generated certificates from the reverse proxy. ***These files are unique to your machine and can present a security risk if exposed. Never share any file in this directory with anyone for any reason. If you accidentally upload these files to GitHub, delete your local copy of these files and remove them from your system certificate store immediately.***
 
 ### `src/main/java/com/virtudoc/web/configuration`
-Java classes that are annotated with `@Bean` or @Configuration` are stored here. These are special classes that may mutate depending on what launch profile is used by Spring.
+Java classes that are annotated with `@Bean` or `@Configuration` are stored here. These are special classes that may mutate depending on what launch profile is used by Spring.
 
 ### `src/main/java/com/virtudoc/web/controller`
 A controller maps some basic high-level logic to a specific route. For example, a controller would say "when the user goes to `/emails/1/delete`, delete the email with `ID = 1`". Controllers are also responsible for session validation and enforcing basic non-ACL security restrictions.
