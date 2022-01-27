@@ -13,7 +13,7 @@ This folder contains some scripts required to set up the GitHub Actions environm
 This directory contains configuration for the SSL proxy.
 
 ### `proxy/cert/*`
-This folder contains auto-generated certificates from the reverse proxy. **These files are unique to your machine and can present a security risk if exposed. Never share any file in this directory with anyone for any reason. If you accidentally upload these files to GitHub, delete your local copy of these files and remove them from your system certificate store immediately.**
+This folder contains auto-generated certificates from the reverse proxy. ***These files are unique to your machine and can present a security risk if exposed. Never share any file in this directory with anyone for any reason. If you accidentally upload these files to GitHub, delete your local copy of these files and remove them from your system certificate store immediately.***
 
 ### `src/main/java/com/virtudoc/web/configuration`
 Java classes that are annotated with `@Bean` or @Configuration` are stored here. These are special classes that may mutate depending on what launch profile is used by Spring.
