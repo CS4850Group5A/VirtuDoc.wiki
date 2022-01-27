@@ -1,7 +1,7 @@
 Here's the TL;DR version of what goes where:
 
 ### `.github/*`
-This folder holds manifest files that tell GitHub Actions how to test your code whenever you submit a pull request or push to the `main` branch.
+This folder holds manifest files that tell GitHub Actions how to test your code whenever you submit a pull request or push to the `main` branch. Generally you won't need to edit these files unless you are introducing something major like a new database or Selenium browser.
 
 ### `.m2-cache/*`
 This directory caches all of your Maven dependencies so that you don't have to re-download everything every time you launch the Docker Compose stack. If you run into Maven-related issues, delete everything in this folder (except for the folder itself and `.m2-cache/.keep`).
