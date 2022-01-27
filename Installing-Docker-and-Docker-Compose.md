@@ -10,6 +10,8 @@ If you see errors stating that the Docker engine could not start, try the follow
 - Ensure that WSL 2 is installed (Windows 10 and later).
 - If you have Windows 10/11 Pro or Enterprise, open Powershell as an administrator and run `Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V -All`. Restart after the command completes.
 
+If you get an error about a file ending in `.sh` not existing, run this command instead of `docker-compose up`: `docker-compose up -d --build web db email`
+
 # MacOS
 ## Installation
 1. Go to [https://www.docker.com/products/docker-desktop](https://www.docker.com/products/docker-desktop) and run the setup.
