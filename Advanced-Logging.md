@@ -5,7 +5,7 @@ The ELK stack is disabled by default because you need 5.2GB of RAM free to run t
 
 ## Launching the ELK stack with the application
 1. Make sure that the Docker Compose stack is not running.
-2. In your console, run `docker-compose --profile=debug up`.
+2. In your console, run `docker-compose --profile debug up`.
 3. Confirm that the application is running at `https://localhost` or `http://localhost:8080` (this may take longer than usual).
 
 ## Configuring Kibana
