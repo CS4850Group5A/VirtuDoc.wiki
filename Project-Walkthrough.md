@@ -9,6 +9,9 @@ This directory caches all of your Maven dependencies so that you don't have to r
 ### `cicd/*`
 This folder contains some scripts required to set up the GitHub Actions environment. Normally you don't need to use these scripts unless you are debugging something with GHA itself. Edit these scripts if you need some special tool to be installed for your tests to pass on GitHub actions.
 
+### `dev/elk/*`
+These files/folders are used by the ELK stack for advanced debugging and log management. See https://github.com/CS4850Group5A/VirtuDoc/wiki/Advanced-Logging for more details.
+
 ### `proxy/*`
 This directory contains configuration for the SSL proxy. Unless you are fixing the proxy container, you shouldn't need to edit anything in here.
 
