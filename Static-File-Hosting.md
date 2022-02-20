@@ -8,3 +8,5 @@ There are some things that you need to keep in mind when naming your files, as e
 - Filenames should be all lowercase, as Linux filesystems are often case-insensitive.
 - Filenames should not use spaces, as this can break some browsers.
 - File extensions should be all lowercase, as that is how the exceptions are written into `SecurityConfig.java`.
+### Images
+- Image files should be in PNG format as this is the smallest file type (uses vector format instead of actual pixel data) and does not suffer from compression artifacts like JPEG.
