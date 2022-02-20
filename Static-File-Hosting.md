@@ -1,0 +1,4 @@
+## How To Add Your Own Files
+1. Place your file in the appropriate directory inside `src/main/resources/static/`. **Do not put files in the static folder itself (except for the favicon).**
+2. If you needed to create a new directory for the above step, make sure to add a security exception to `src/main/java/com/virtudoc/web/configuration/SecurityConfiguration.java`. It should be of the format `/<directory>/**.<ext>` or `/<directory>/**` if there are many kinds of extensions for that file type.
+3. Inside your view HTML file, reference the file with `src="/<directory>/<filename>.<ext>"` (replace `src` with the correct attribute name if it is not appropriate for your tag class).
