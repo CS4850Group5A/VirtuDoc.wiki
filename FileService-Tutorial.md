@@ -46,4 +46,4 @@ public void downloadFile(HttpServletResponse response) {
 }
 ```
 
-To get the file handle, you can use a GET variable as shown here and pass through the file ID from somewhere else (e.g. a file listing page): [https://stackoverflow.com/a/5673356](https://stackoverflow.com/a/5673356). You could then call `/download/5` to download the file with ID 5.
+To get the file handle, you can use a GET variable as shown here and pass through the file ID from somewhere else (e.g. a file listing page): [https://stackoverflow.com/a/5673356](https://stackoverflow.com/a/5673356). You could then call `/download/5` to download the file with ID 5. Note that if you call `fileService.GetFile()` on a non-public file, you will need to pass a `UserAccount` object in a similar manner to `fileService.CreateFile()` as noted above.
