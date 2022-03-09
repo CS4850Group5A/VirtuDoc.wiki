@@ -10,3 +10,6 @@ There are some things that you need to keep in mind when naming your files, as e
 - File extensions should be all lowercase, as that is how the exceptions are written into `SecurityConfig.java`.
 ### Images
 - Image files should be in PNG format as this is the smallest file type (uses vector format instead of actual pixel data) and does not suffer from compression artifacts like JPEG.
+
+### Emails
+- Email clients have no context for what our site URL is, so all image/asset references must be absolute (e.g. `https://virtudoc.herokuapp.com/img/...`). https://github.com/CS4850Group5A/VirtuDoc/issues/185 will bring some improvements to working with this edge case for asset hosting.
