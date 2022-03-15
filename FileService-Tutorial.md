@@ -17,7 +17,7 @@ In `upload.html`, add the following:
 At the top of your FileController class, import the `FileService`:
 
 ```java
-@autowired
+@Autowired
 private FileService fileService;
 ```
 
