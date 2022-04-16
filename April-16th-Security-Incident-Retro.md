@@ -54,3 +54,12 @@ The following is a worst-case scenario, assuming that all of the protections men
 - [ ] Once the incident is marked as resolved by the Heroku security team, @ARMmaster17 will set up a new OAuth token under the @CS4850Group5A account that will be used for Heroku -> GitHub communication.
 - [x] @ARMmaster17 will test that Docker containers can be deployed manually using the Heroku and Docker CLI. If the incident is not resolved before our Sprint 3 presentation, this method will be used to push new code.
 - [ ] @ARMmaster17 will continue to monitor status updates from Travis CI to confirm that there is no impact from a second breach, and that the revocation of the OAuth token from TCI was an unrelated action.
+
+## Learnings
+- Use service accounts, not human accounts for CI/CD.
+- Every repository should have its own credentials to a service.
+- Even if your repository is private, always assume that anyone can read your code.
+- Deploys should always require human approval at some stage in the process.
+- Zero/low-trust architectures can severely limit a blast radius when done right.
+- Repositories should have a "break-glass" procedure to deploy when their CI/CD is down or compromised.
+- Sending signed containers is far more secure than directly hooking in your application's source code.
