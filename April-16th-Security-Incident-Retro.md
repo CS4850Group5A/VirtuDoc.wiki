@@ -48,6 +48,7 @@ The following is a worst-case scenario, assuming that all of the protections men
 
 ### Actual Impact
 - GitHub account audits of both @ARMmaster17's account and @CS4850Group5A revealed no suspicious activity. All OAuth tokens have been revoked, so no future impact can occur from this incident.
+- Deploys through GHA are no longer working, and will not work until OAuth is set up again.
 
 ## Action items
 - [ ] Once the incident is marked as resolved by the Heroku security team, @ARMmaster17 will set up a new OAuth token under the @CS4850Group5A account that will be used for Heroku -> GitHub communication.
