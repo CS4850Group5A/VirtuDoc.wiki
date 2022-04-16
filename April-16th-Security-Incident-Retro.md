@@ -44,7 +44,7 @@ The following is a worst-case scenario, assuming that all of the protections men
 3. Actor uses plaintext database credentials to access customer data (theoretical impact: `7 users x $50,000 HIPAA breach fine = $350K fine plus 12 months of prison if found guilty` also if any users live in the EU: `up to $10,806,000 fine for GDPR violation`).
 4. Actor pushes code and deploys a crypto miner on Heroku using our account (theoretical impact: auto-banned from Heroku account, time lost looking for a new PaaS provider and migrating tooling to new platform).
 5. Actor logs into website using hard-coded credentials in repository. Pretends to be a doctor or admin and solicits further information from patients (theoretical impact: `$50,000 per Class 4 HIPAA violation (e.g. per patient)`).
-6. Actor pushes code that leverages our Mailgun emailing service (theoretical impact: $16K per email sent under the CAN-SPAM act of 2003`).
+6. Actor pushes code that leverages our Mailgun emailing service (theoretical impact: `$16K per email sent under the CAN-SPAM act of 2003`).
 
 ### Actual Impact
 - GitHub account audits of both @ARMmaster17's account and @CS4850Group5A revealed no suspicious activity. All OAuth tokens have been revoked, so no future impact can occur from this incident.
