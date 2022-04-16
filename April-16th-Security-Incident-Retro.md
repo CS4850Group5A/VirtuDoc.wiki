@@ -36,7 +36,7 @@ Assuming no further updates from Heroku, no further action is being taken at thi
 - Our deploy pipeline should not have been using an OAuth token shared with @ARMmaster17's account. Although not related to this incident, it was noted that a breach in one of @ARMmaster17's repositories would affect Virtudoc, and vice-versa.
 - For the duration of the incident response by Heroku, we are unable to automatically push new code to production. Instead containers must be built locally and then pushed to Heroku using the CLI tool.
 
-## Estimated Impact
+## Business Impact
 ### Theoretical Impact
 The following is a worst-case scenario, assuming that all of the protections mentioned above are not true or a bad actor found a way to circumvent them:
 1. Actor obtains OAuth token from Heroku breach.
