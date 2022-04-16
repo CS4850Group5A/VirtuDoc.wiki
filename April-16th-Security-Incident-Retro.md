@@ -63,3 +63,8 @@ The following is a worst-case scenario, assuming that all of the protections men
 - Zero/low-trust architectures can severely limit a blast radius when done right.
 - Repositories should have a "break-glass" procedure to deploy when their CI/CD is down or compromised.
 - Sending signed containers is far more secure than directly hooking in your application's source code.
+
+## Resources
+- https://github.blog/2022-04-15-security-alert-stolen-oauth-user-tokens/
+- https://news.ycombinator.com/item?id=31048646
+- https://status.heroku.com/
