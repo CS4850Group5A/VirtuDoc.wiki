@@ -38,7 +38,7 @@ Assuming no further updates from Heroku, no further action is being taken at thi
 
 ## Business Impact
 ### Theoretical Impact
-The following is a worst-case scenario, assuming that all of the protections mentioned above are not true or a bad actor found a way to circumvent them:
+The following is a worst-case scenario, assuming that all of the protections mentioned above are not true or a bad actor found a way to circumvent them. The purpose of this exercise is to show the financial and legal impact of this breach, had we not followed the practices we currently do.
 1. Actor obtains OAuth token from Heroku breach.
 2. Actor gains access to our private repository and clones it locally.
 3. Actor uses plaintext database credentials to access customer data (theoretical impact: `7 users x $50,000 HIPAA breach fine = $350K fine plus 12 months of prison if found guilty` also if any users live in the EU: `up to $10,806,000 fine for GDPR violation`).
