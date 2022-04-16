@@ -55,7 +55,7 @@ The following is a worst-case scenario, assuming that all of the protections men
 - [x] @ARMmaster17 will test that Docker containers can be deployed manually using the Heroku and Docker CLI. If the incident is not resolved before our Sprint 3 presentation, this method will be used to push new code.
 - [ ] @ARMmaster17 will continue to monitor status updates from Travis CI to confirm that there is no impact from a second breach, and that the revocation of the OAuth token from TCI was an unrelated action.
 
-## Learnings
+## Key Takeaways
 - Use service accounts, not human accounts for CI/CD.
 - Every repository should have its own credentials to a service.
 - Even if your repository is private, always assume that anyone can read your code.
