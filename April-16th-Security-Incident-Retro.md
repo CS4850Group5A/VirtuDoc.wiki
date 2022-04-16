@@ -1,11 +1,11 @@
 ## Summary
 
-On 4-16-2022, a notice was sent from Heroku indicating a possible data breach regarding a system that stores credentials to authenticate with GitHub. After reviewing audit access logs, and pre-emptively revoking all Heroku OAuth tokens, it has been determined that there was no compromise of Heroku services, application source code integrity, or user data.
+On 4-16-2022, a notice was sent from Heroku indicating a possible data breach regarding a system that stores credentials to authenticate with GitHub. After reviewing audit access logs, and pre-emptively revoking all Heroku OAuth tokens, it has been determined that there was no compromise of VirtuDoc services, application source code integrity, or user data.
 
 ## Event Log
 
 ### 4-8
-- **Unknown Time** - Some unconfirmed sources estimate that starting on this date, several private repositories on GitHub that deploy to Heroku through GHA were cloned by suspicious sources.
+- **Unknown Time** - Some unconfirmed sources estimate that starting on this date, several private repositories on GitHub that deploy to Heroku through GHA were cloned by suspicious sources, indicating a possible start date for the attack.
 
 ### 4-15
 - **Unknown Time** - An employee at Travis CI disabled their OAuth token on @ARMmaster17's account.
