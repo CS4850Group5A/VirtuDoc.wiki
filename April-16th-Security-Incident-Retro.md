@@ -53,3 +53,4 @@ The following is a worst-case scenario, assuming that all of the protections men
 ## Action items
 - [ ] Once the incident is marked as resolved by the Heroku security team, @ARMmaster17 will set up a new OAuth token under the @CS4850Group5A account that will be used for Heroku -> GitHub communication.
 - [ ] @ARMmaster17 will test that Docker containers can be deployed manually using the Heroku and Docker CLI. If the incident is not resolved before our Sprint 3 presentation, this method will be used to push new code.
+- [ ] @ARMmaster17 will continue to monitor status updates from Travis CI to confirm that there is no impact from a second breach, and that the revocation of the OAuth token from TCI was an unrelated action.
