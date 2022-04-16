@@ -41,7 +41,7 @@ Assuming no further updates from Heroku, no further action is being taken at thi
 The following is a worst-case scenario, assuming that all of the protections mentioned above are not true or a bad actor found a way to circumvent them. The purpose of this exercise is to show the financial and legal impact of this breach, had we not followed the practices we currently do.
 1. Actor obtains OAuth token from Heroku breach.
 2. Actor gains access to our private repository and clones it locally.
-3. Actor uses plaintext database credentials to access customer data (theoretical impact: `7 users x $50,000 HIPAA breach fine = $350K fine plus 12 months of prison if found guilty` also if any users live in the EU: `up to $10,806,000 fine for GDPR violation`).
+3. Actor uses plaintext database credentials to access customer data (theoretical impact: `4 user accounts x $50,000 HIPAA breach fine = $200K fine plus 12 months of prison if found guilty` also if any users live in the EU: `up to $10,806,000 fine for GDPR violation`).
 4. Actor pushes code and deploys a crypto miner on Heroku using our account (theoretical impact: auto-banned from Heroku account, time lost looking for a new PaaS provider and migrating tooling to new platform).
 5. Actor logs into website using hard-coded credentials in repository. Pretends to be a doctor or admin and solicits further information from patients (theoretical impact: `$50,000 per Class 4 HIPAA violation (e.g. per patient)`).
 6. Actor pushes code that leverages our Mailgun emailing service (theoretical impact: `$16K per email sent under the CAN-SPAM act of 2003`).
