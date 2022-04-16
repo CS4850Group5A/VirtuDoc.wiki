@@ -1,6 +1,6 @@
 ## Summary
 
-At approximately 1 AM on 4-16-2022, a notice was sent from Heroku indicating a possible supply-chain attack regarding how Heroku authenticates with GitHub. After reviewing audit access logs, and pre-emptively revoking all Heroku OAuth tokens, it has been determined that there was no compromise of Heroku services, application source code integrity, or user data.
+On 4-16-2022, a notice was sent from Heroku indicating a possible supply-chain attack regarding how Heroku authenticates with GitHub. After reviewing audit access logs, and pre-emptively revoking all Heroku OAuth tokens, it has been determined that there was no compromise of Heroku services, application source code integrity, or user data.
 
 ## Event Log
 
