@@ -8,7 +8,7 @@ On 4-16-2022, a notice was sent from Heroku indicating a possible data breach re
 - **Unknown Time** - Some unconfirmed sources estimate that starting on this date, several private repositories on GitHub that deploy to Heroku through GHA were cloned by suspicious sources.
 
 ### 4-15
-- **Unknown Time** - An employee at Travis CI disabled the OAuth token on @ARMmaster17's account.
+- **Unknown Time** - An employee at Travis CI disabled their OAuth token on @ARMmaster17's account.
 
 ### 4-16
 - **12:03 AM** - A notice was sent from Heroku explaining that a security incident had occurred, and that users would be notified if they were affected.
