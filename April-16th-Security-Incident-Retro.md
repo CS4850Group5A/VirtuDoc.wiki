@@ -13,7 +13,7 @@ On 4-16-2022, a notice was sent from Heroku indicating a possible data breach re
 ### 4-16
 - **12:03 AM** - A notice was sent from Heroku explaining that a security incident had occurred, and that users would be notified if they were affected.
 - **Early Morning** - Further information was sent from Heroku on their status page stating that as a precautionary measure, they are revoking ALL OAuth tokens for all customers.
-- **Early Morning** - Various unconfirmed sources are stating that suspicious activity has also been seen with Travis CI OAuth tokens, indicating a possible larger supply-chain attack through a vector not affiliated with Heroku or Travis CI alone.
+- **Early Morning** - Various unconfirmed sources are stating that suspicious activity has also been seen with Travis CI OAuth tokens, indicating a possible larger supply-chain attack through an unknown vector.
 - **10:45 AM** - Email is seen by @ARMmaster17 from Heroku.
 - **11:00 AM** - OAuth tokens are disabled on @ARMmaster17's account for both Heroku. OAuth tokens for Travis CI were noted to have been already revoked by Travis CI staff.
 - **12:10 PM** - Audit complete of VirtuDoc repository. Results have been documented below.
